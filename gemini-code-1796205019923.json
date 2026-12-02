@@ -1,0 +1,15 @@
+{
+  "libraryName": "My Interactive E-Book Store",
+  "books": [
+    {
+      "id": "book-1",
+      "title": "Engineering Chemistry Unit 1",
+      "author": "Prof. Rahul",
+      "type": "epub",
+      "category": "Chemistry",
+      "fileSize": "12 MB",
+      "coverUrl": "https://rahul-prof.github.io/my-ebook-library/cover1.jpg",
+      "downloadUrl": "https://rahul-prof.github.io/my-ebook-library/chemistry-unit1.epub"
+    }
+  ]
+}
