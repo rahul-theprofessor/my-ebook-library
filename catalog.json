@@ -3,7 +3,7 @@
   "books": [
     {
       "id": "book-1",
-      "title": "Unit-1",
+      "title": "applied chemistry",
       "author": "Prof. Rahul",
       "type": "epub",
       "category": "Chemistry",
